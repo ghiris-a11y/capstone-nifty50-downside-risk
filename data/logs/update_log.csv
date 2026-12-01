@@ -2466,3 +2466,143 @@ run_utc,ticker,level,new_rows,message
 2026-12-01 04:03:18,MARUTI.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
 2026-12-01 04:03:18,NESTLEIND.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
 2026-12-01 04:03:18,TITAN.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
+2026-12-01 04:07:32,ADANIPORTS.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,ADANIPORTS.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,ADANIPORTS.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,APOLLOHOSP.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,APOLLOHOSP.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,APOLLOHOSP.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,ASIANPAINT.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,ASIANPAINT.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,ASIANPAINT.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,AXISBANK.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,AXISBANK.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,AXISBANK.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,BAJAJ-AUTO.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,BAJAJ-AUTO.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,BAJAJ-AUTO.NS,ok,0,stored 1600 rows to 2026-11-27; appended 0
+2026-12-01 04:07:32,BAJFINANCE.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,BAJFINANCE.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,BAJFINANCE.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,BAJAJFINSV.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,BAJAJFINSV.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,BAJAJFINSV.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,BEL.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,BEL.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,BEL.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,BHARTIARTL.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,BHARTIARTL.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,BHARTIARTL.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,CIPLA.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,CIPLA.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,CIPLA.NS,ok,0,stored 1600 rows to 2026-11-27; appended 0
+2026-12-01 04:07:32,COALINDIA.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,COALINDIA.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,COALINDIA.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,DRREDDY.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,DRREDDY.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,DRREDDY.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,EICHERMOT.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,EICHERMOT.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,EICHERMOT.NS,ok,0,stored 1600 rows to 2026-11-27; appended 0
+2026-12-01 04:07:32,GRASIM.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,GRASIM.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,GRASIM.NS,ok,0,stored 1600 rows to 2026-11-27; appended 0
+2026-12-01 04:07:32,HCLTECH.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,HCLTECH.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,HCLTECH.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,HDFCBANK.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,HDFCBANK.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,HDFCBANK.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,HINDALCO.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,HINDALCO.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,HINDALCO.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,HINDUNILVR.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,HINDUNILVR.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,HINDUNILVR.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,ICICIBANK.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,ICICIBANK.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,ICICIBANK.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,INFY.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,INFY.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,INFY.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,ITC.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,ITC.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,ITC.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,JSWSTEEL.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,JSWSTEEL.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,JSWSTEEL.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,KOTAKBANK.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,KOTAKBANK.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,KOTAKBANK.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,LT.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,LT.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,LT.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,M&M.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,M&M.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,M&M.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,MARUTI.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,MARUTI.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,MARUTI.NS,ok,0,stored 1600 rows to 2026-11-27; appended 0
+2026-12-01 04:07:32,NESTLEIND.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,NESTLEIND.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,NESTLEIND.NS,ok,0,stored 1600 rows to 2026-11-27; appended 0
+2026-12-01 04:07:32,NTPC.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,NTPC.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,NTPC.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,ONGC.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,ONGC.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,ONGC.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,POWERGRID.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,POWERGRID.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,POWERGRID.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,RELIANCE.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,RELIANCE.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,RELIANCE.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,SBIN.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,SBIN.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,SBIN.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,SHRIRAMFIN.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,SHRIRAMFIN.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,SHRIRAMFIN.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,SUNPHARMA.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,SUNPHARMA.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,SUNPHARMA.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,TATACONSUM.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,TATACONSUM.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,TATACONSUM.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,TATASTEEL.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,TATASTEEL.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,TATASTEEL.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,TCS.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,TCS.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,TCS.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,TECHM.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,TECHM.NS,flag,0,adj_close changed by more than 0.5% on overlap days (possible corporate action or re-adjustment): 2026-11-19 1723.0000->861.5000; 2026-11-20 1746.2000->873.1000; 2026-11-23 1777.5000->888.7500; 2026-11-25 1801.2000->900.6000; 2026-11-26 1854.7000->927.3500
+2026-12-01 04:07:32,TECHM.NS,flag,0,quarantined 2 rows from 2026-11-27: move -71.5%
+2026-12-01 04:07:32,TECHM.NS,ok,0,stored 1600 rows to 2026-11-26; appended 0
+2026-12-01 04:07:32,TITAN.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,TITAN.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,TITAN.NS,ok,0,stored 1600 rows to 2026-11-27; appended 0
+2026-12-01 04:07:32,ULTRACEMCO.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,ULTRACEMCO.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,ULTRACEMCO.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,WIPRO.NS,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,WIPRO.NS,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,WIPRO.NS,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,^NSEI,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,^NSEI,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,^NSEI,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,^INDIAVIX,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,^INDIAVIX,info,0,overlap check passed on 5 days
+2026-12-01 04:07:32,^INDIAVIX,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,INR=X,info,0,skipped today's row (2026-12-01): market data not final before 16:30 IST
+2026-12-01 04:07:32,INR=X,flag,0,adj_close changed by more than 0.5% on overlap days (possible corporate action or re-adjustment): 2026-11-25 92.2200->92.8066; 2026-11-27 92.9800->92.4499
+2026-12-01 04:07:32,INR=X,ok,0,stored 1600 rows to 2026-11-30; appended 0
+2026-12-01 04:07:32,BAJAJ-AUTO.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
+2026-12-01 04:07:32,CIPLA.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
+2026-12-01 04:07:32,EICHERMOT.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
+2026-12-01 04:07:32,GRASIM.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
+2026-12-01 04:07:32,MARUTI.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
+2026-12-01 04:07:32,NESTLEIND.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
+2026-12-01 04:07:32,TITAN.NS,warning,0,no row on Nifty trading day(s): 2026-11-30
