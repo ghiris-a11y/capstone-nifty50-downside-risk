@@ -133,3 +133,20 @@ def test_missing_adj_close_on_older_day_is_still_held_back():
     new, _, logs, failed = run(f)
     assert not failed and len(new) == 0
     assert any("held back" in m and "adj_close" in m for _, m in logs)
+
+
+def test_uniform_history_rescale_is_detected_and_then_validates():
+    """2:1 split: Yahoo halves every past price. Stored history is rescaled by 0.5 and the new rows pass."""
+    split = frame(["2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16"],
+                  [50, 50.5, 51, 50.5, 50, 49])
+    stored, factor = u.rescale_for_corporate_action(STORED, split)
+    assert factor == 0.5 and stored["adj_close"].tolist() == [50, 50.5, 51, 50.5, 50]
+    new, quar, logs, failed = run(split, stored=stored)
+    assert not failed and len(quar) == 0 and new["date"].dt.strftime("%Y-%m-%d").tolist() == ["2026-11-16"]
+
+
+def test_non_uniform_overlap_change_is_not_rescaled():
+    """Revisions that differ day by day (e.g. FX) are not treated as a split; they stay flagged."""
+    f = frame(["2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13"], [101, 104, 101, 100])
+    stored, factor = u.rescale_for_corporate_action(STORED, f)
+    assert factor is None and stored is STORED

@@ -68,6 +68,29 @@ def to_long(df, sym):
     return out.reset_index(drop=True)
 
 
+SPLIT_MIN_OVERLAP = 3     # overlap days needed before stored history is rescaled
+SPLIT_UNIFORM_TOL = 0.001  # every overlap ratio within 0.1% of the median ratio
+
+
+def rescale_for_corporate_action(stored, fetched):
+    """Split, bonus or dividend re-adjustment: Yahoo rescales a stock's whole adjusted history, so every
+    overlap day changes by the same factor (2:1 split -> 0.5). If that factor is uniform on at least
+    SPLIT_MIN_OVERLAP overlap days and differs from 1 by more than OVERLAP_TOL, stored adj_close is multiplied
+    by it so stored and new prices are on one basis. Returns (stored, factor or None). Non-uniform changes
+    are left alone and still flagged / quarantined by validate_new_rows."""
+    if not len(stored) or not len(fetched):
+        return stored, None
+    ov = fetched[["date", "adj_close"]].dropna().merge(stored[["date", "adj_close"]], on="date",
+                                                        suffixes=("", "_stored"))
+    if len(ov) < SPLIT_MIN_OVERLAP:
+        return stored, None
+    ratio = ov["adj_close"] / ov["adj_close_stored"]
+    factor = float(ratio.median())
+    if abs(factor - 1) <= OVERLAP_TOL or (ratio / factor - 1).abs().max() > SPLIT_UNIFORM_TOL:
+        return stored, None
+    return stored.assign(adj_close=stored["adj_close"] * factor), factor
+
+
 def validate_new_rows(stored, fetched, sym, today_ist, now_ist_hm):
     """Pure validation step. stored/fetched: long frames for one symbol.
     Returns (rows_to_append, quarantined_rows, log_entries, failed: bool)."""
@@ -214,7 +237,14 @@ def main():
             log_rows.append(dict(run_utc=run_utc, ticker=sym, level="error", new_rows=0,
                                  message=f"no data returned from {start}"))
             continue
-        new, quar, logs, failed = validate_new_rows(stored, to_long(raw, sym), sym, now.date(),
+        fetched = to_long(raw, sym)
+        stored, factor = rescale_for_corporate_action(stored, fetched)
+        if factor is not None:
+            stored_all.loc[stored_all["ticker"] == sym, "adj_close"] *= factor
+            log_rows.append(dict(run_utc=run_utc, ticker=sym, level="flag", new_rows=0,
+                                 message=f"Yahoo rescaled the whole history by {factor:.6f} (split, bonus or dividend "
+                                         f"re-adjustment); stored {len(stored)} adj_close rows rescaled to match"))
+        new, quar, logs, failed = validate_new_rows(stored, fetched, sym, now.date(),
                                                     (now.hour, now.minute))
         if failed:
             failures.append(sym)
