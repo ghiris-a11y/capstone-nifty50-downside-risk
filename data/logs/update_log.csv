@@ -4127,3 +4127,91 @@ run_utc,ticker,level,new_rows,message
 2026-12-17 18:34:00,^INDIAVIX,ok,1,stored 1600 rows to 2026-12-15; appended 1
 2026-12-17 18:34:00,INR=X,info,1,overlap check passed on 5 days
 2026-12-17 18:34:00,INR=X,ok,1,stored 1600 rows to 2026-12-16; appended 1
+2026-12-18 18:16:07,ADANIPORTS.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,ADANIPORTS.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,APOLLOHOSP.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,APOLLOHOSP.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,ASIANPAINT.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,ASIANPAINT.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,AXISBANK.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,AXISBANK.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,BAJAJ-AUTO.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,BAJAJ-AUTO.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,BAJFINANCE.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,BAJFINANCE.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,BAJAJFINSV.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,BAJAJFINSV.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,BEL.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,BEL.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,BHARTIARTL.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,BHARTIARTL.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,CIPLA.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,CIPLA.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,COALINDIA.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,COALINDIA.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,DRREDDY.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,DRREDDY.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,EICHERMOT.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,EICHERMOT.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,GRASIM.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,GRASIM.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,HCLTECH.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,HCLTECH.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,HDFCBANK.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,HDFCBANK.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,HINDALCO.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,HINDALCO.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,HINDUNILVR.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,HINDUNILVR.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,ICICIBANK.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,ICICIBANK.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,INFY.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,INFY.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,ITC.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,ITC.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,JSWSTEEL.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,JSWSTEEL.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,KOTAKBANK.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,KOTAKBANK.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,LT.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,LT.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,M&M.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,M&M.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,MARUTI.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,MARUTI.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,NESTLEIND.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,NESTLEIND.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,NTPC.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,NTPC.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,ONGC.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,ONGC.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,POWERGRID.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,POWERGRID.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,RELIANCE.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,RELIANCE.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,SBIN.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,SBIN.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,SHRIRAMFIN.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,SHRIRAMFIN.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,SUNPHARMA.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,SUNPHARMA.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,TATACONSUM.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,TATACONSUM.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,TATASTEEL.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,TATASTEEL.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,TCS.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,TCS.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,TECHM.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,TECHM.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,TITAN.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,TITAN.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,ULTRACEMCO.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,ULTRACEMCO.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,WIPRO.NS,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,WIPRO.NS,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,^NSEI,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,^NSEI,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,^INDIAVIX,info,2,overlap check passed on 5 days
+2026-12-18 18:16:07,^INDIAVIX,ok,2,stored 1600 rows to 2026-12-16; appended 2
+2026-12-18 18:16:07,INR=X,info,1,overlap check passed on 5 days
+2026-12-18 18:16:07,INR=X,ok,1,stored 1600 rows to 2026-12-17; appended 1
