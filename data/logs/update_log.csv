@@ -5089,3 +5089,134 @@ run_utc,ticker,level,new_rows,message
 2026-12-29 20:54:36,^INDIAVIX,ok,1,stored 1600 rows to 2026-12-24; appended 1
 2026-12-29 20:54:36,INR=X,flag,1,adj_close changed by more than 0.5% on overlap days (possible corporate action or re-adjustment): 2026-12-28 93.4800->92.8391
 2026-12-29 20:54:36,INR=X,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,ADANIPORTS.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,ADANIPORTS.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,ADANIPORTS.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,APOLLOHOSP.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,APOLLOHOSP.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,APOLLOHOSP.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,ASIANPAINT.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,ASIANPAINT.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,ASIANPAINT.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,AXISBANK.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,AXISBANK.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,AXISBANK.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,BAJAJ-AUTO.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,BAJAJ-AUTO.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,BAJAJ-AUTO.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,BAJFINANCE.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,BAJFINANCE.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,BAJFINANCE.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,BAJAJFINSV.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,BAJAJFINSV.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,BAJAJFINSV.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,BEL.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,BEL.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,BEL.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,BHARTIARTL.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,BHARTIARTL.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,BHARTIARTL.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,CIPLA.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,CIPLA.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,CIPLA.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,COALINDIA.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,COALINDIA.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,COALINDIA.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,DRREDDY.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,DRREDDY.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,DRREDDY.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,EICHERMOT.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,EICHERMOT.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,EICHERMOT.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,GRASIM.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,GRASIM.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,GRASIM.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,HCLTECH.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,HCLTECH.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,HCLTECH.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,HDFCBANK.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,HDFCBANK.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,HDFCBANK.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,HINDALCO.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,HINDALCO.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,HINDALCO.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,HINDUNILVR.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,HINDUNILVR.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,HINDUNILVR.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,ICICIBANK.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,ICICIBANK.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,ICICIBANK.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,INFY.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,INFY.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,INFY.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,ITC.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,ITC.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,ITC.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,JSWSTEEL.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,JSWSTEEL.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,JSWSTEEL.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,KOTAKBANK.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,KOTAKBANK.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,KOTAKBANK.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,LT.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,LT.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,LT.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,M&M.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,M&M.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,M&M.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,MARUTI.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,MARUTI.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,MARUTI.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,NESTLEIND.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,NESTLEIND.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,NESTLEIND.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,NTPC.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,NTPC.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,NTPC.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,ONGC.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,ONGC.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,ONGC.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,POWERGRID.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,POWERGRID.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,POWERGRID.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,RELIANCE.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,RELIANCE.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,RELIANCE.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,SBIN.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,SBIN.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,SBIN.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,SHRIRAMFIN.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,SHRIRAMFIN.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,SHRIRAMFIN.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,SUNPHARMA.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,SUNPHARMA.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,SUNPHARMA.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,TATACONSUM.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,TATACONSUM.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,TATACONSUM.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,TATASTEEL.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,TATASTEEL.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,TATASTEEL.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,TCS.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,TCS.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,TCS.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,TECHM.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,TECHM.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,TECHM.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,TITAN.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,TITAN.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,TITAN.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,ULTRACEMCO.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,ULTRACEMCO.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,ULTRACEMCO.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,WIPRO.NS,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,WIPRO.NS,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,WIPRO.NS,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,^NSEI,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,^NSEI,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,^NSEI,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,^INDIAVIX,info,1,overlap check passed on 5 days
+2026-12-30 23:51:09,^INDIAVIX,warning,1,empty prices from 2026-12-30 (Yahoo not final yet; empty: close/adj_close); 1 row(s) held back and retried next run
+2026-12-30 23:51:09,^INDIAVIX,ok,1,stored 1600 rows to 2026-12-28; appended 1
+2026-12-30 23:51:09,INR=X,flag,1,adj_close changed by more than 0.5% on overlap days (possible corporate action or re-adjustment): 2026-12-28 93.4800->92.8391
+2026-12-30 23:51:09,INR=X,ok,1,stored 1600 rows to 2026-12-29; appended 1
